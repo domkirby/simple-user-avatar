@@ -1,10 +1,14 @@
 (function ($) {
   'use strict';
 
+  if (typeof tua_obj === 'undefined') {
+    return;
+  }
+
   const selectors = {
-    attachmentId: 'input[name="' + sua_obj.input_name + '"]',
-    attachmentAvatar: '.sua-attachment-avatar',
-    attachmentDesc: '#sua-attachment-description',
+    attachmentId: 'input[name="' + tua_obj.input_name + '"]',
+    attachmentAvatar: '.tua-attachment-avatar',
+    attachmentDesc: '#tua-attachment-description',
     buttonAdd: '#btn-media-add',
     buttonRemove: '#btn-media-remove'
   };
@@ -18,8 +22,8 @@
   };
 
   const preferredSizes = ['thumbnail', 'medium', 'large', 'full'];
-  const defaultAvatarSrc = sua_obj.default_avatar_src || '';
-  const defaultAvatarSrcSet = sua_obj.default_avatar_srcset || '';
+  const defaultAvatarSrc = tua_obj.default_avatar_src || '';
+  const defaultAvatarSrcSet = tua_obj.default_avatar_srcset || '';
 
   function updateAttachment(attachmentSrc, attachmentSrcSet, attachmentId) {
     const src = attachmentSrc || defaultAvatarSrc;

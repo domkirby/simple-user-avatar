@@ -1,24 +1,21 @@
-# Simple User Avatar
+# Tiny User Avatar
 
-[Simple User Avatar](https://wordpress.org/plugins/simple-user-avatar/) is a [WordPress](https://wordpress.org) plugin that help users to add or remove their avatar using images from his **Media Library**.
+A small fork of [Simple User Avatar](https://wordpress.org/plugins/simple-user-avatar/) by Matteo Manna. It lets users add or remove their avatar using images from the **Media Library**.
+
+The fork is renamed so it can coexist with the original. Avatars saved by the original plugin (`mm_sua_attachment_id` user meta) are still read; new saves use `tua_attachment_id`.
 
 ## Installation
 
-1. Upload `simple-user-avatar` directory to the `/wp-content/plugins/` directory;
-2. Activate the plugin through the **Plugins** menu in [WordPress](https://wordpress.org);
-3. Now you have a new option in the user page;
+1. Upload the `tiny-user-avatar` directory to `/wp-content/plugins/`;
+2. Activate the plugin through the **Plugins** menu;
+3. Use the new option on the user profile page.
 
-## Contributing
-[Pull requests](https://github.com/MatteoManna/simple-user-avatar/pulls) are welcome. For major changes please open an issue first to discuss what you would like to change.
+Users may pick only images they uploaded, unless they can edit the attachment.
 
-## Translate
+## Build
 
-You can help to translate this plugin to your language going to [Translating WordPress](https://translate.wordpress.org/projects/wp-plugins/simple-user-avatar/).
+`npm install && npm run build:js` regenerates `admin/js/scripts.min.js`. `admin/css/style.min.css` is hand-minified from `admin/css/scss/main.scss`.
 
-## Support
+## Credit
 
-If you need support you can write a **new topic** on [WordPress Support](https://wordpress.org/support/plugin/simple-user-avatar/). The author [Matteo Manna](https://www.linkedin.com/in/matteomanna/) will reply to you as soon as possible.
-
-## Donate
-
-_Simple User Avatar_ is an open source software. If you want to offer a coffee :coffee: to the author [Matteo Manna](https://www.linkedin.com/in/matteomanna/) you can donate using [PayPal](https://www.paypal.com/donate/?cmd=_donations&business=matteomanna87%40gmail%2ecom).
+Original plugin by [Matteo Manna](https://matteomanna.com/). Licensed under GPL v2 or later (see `LICENSE.md`).
